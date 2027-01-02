@@ -166,3 +166,40 @@
   .hero.v .crumb + p{margin-top:1.2rem}
   footer .brand svg{width:30px;height:30px}
   noscript img.pixel{display:none}
+
+  /* buyer resource pages */
+  .hero.article{padding:3.4rem 0 2.4rem}
+  .hero.article .wrap{display:block;max-width:48rem}
+  .hero.article h1{font-size:clamp(2.2rem,4.4vw,3.3rem);margin:.9rem 0 1.1rem}
+  .hero.article .sub{max-width:42rem}
+  .hero.article .cta{margin-top:1.6rem}
+  .takeaways{max-width:44rem;margin:0;padding:1.2rem 1.3rem 1.25rem;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
+  .takeaways h2{font-size:1.15rem;margin:0 0 .7rem}
+  .takeaways ul{margin:0;padding-left:1.15rem;color:var(--ink-2)}
+  .takeaways li + li{margin-top:.4rem}
+  .copy h3{font-size:1.2rem;margin:1.4rem 0 .5rem}
+  .copy a{color:var(--pine);font-weight:600;text-decoration:none}
+  .copy a:hover{color:var(--pine-deep)}
+  .faq details p + p{margin-top:.7rem}
+  .faq a{color:var(--pine);font-weight:600}
+  .table-wrap{overflow-x:auto;margin:1.2rem 0 0;border:1px solid var(--rule);border-radius:12px;background:var(--surface)}
+  table.cmp{width:100%;border-collapse:collapse;min-width:36rem;font-size:.94rem}
+  table.cmp th,table.cmp td{padding:.85rem 1rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+  table.cmp th{background:var(--mist);font-weight:600;color:var(--ink)}
+  table.cmp td{color:var(--ink-2)}
+  table.cmp tr:last-child td{border-bottom:0}
+  .related{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;max-width:54rem}
+  .related a{display:block;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:1.2rem 1.3rem;text-decoration:none}
+  .related a:hover{border-color:var(--pine)}
+  .related b{display:block;font-family:var(--f-display);font-size:1.15rem;margin-bottom:.35rem}
+  .related span{color:var(--ink-2);font-size:.94rem}
+  .howto{list-style:none;counter-reset:how;padding:0;margin:0;max-width:44rem;border-top:1px solid var(--ink)}
+  .howto li{counter-increment:how;display:grid;grid-template-columns:2.8rem 1fr;gap:.5rem;padding:1.15rem 0;border-bottom:1px solid var(--rule)}
+  .howto li::before{content:counter(how,decimal-leading-zero);font-family:var(--f-mono);font-size:.78rem;font-weight:700;color:var(--pine);padding-top:.25rem}
+  .howto b{display:block;font-weight:600}
+  .howto span{display:block;color:var(--ink-2);font-size:.96rem;margin-top:.25rem}
+  @media (max-width:760px){.related{grid-template-columns:1fr}}
+  .guides{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+  a.type{text-decoration:none;color:inherit}
+  a.type:hover{border-color:var(--pine)}
+  @media (max-width:760px){.guides{grid-template-columns:1fr}}
