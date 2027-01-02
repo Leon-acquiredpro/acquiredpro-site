@@ -89,6 +89,10 @@ Campaigns run in the states the firm is licensed to take cases in. Lead generati
 - Home: https://acquiredpro.io/
 - Workers' compensation leads for law firms: https://acquiredpro.io/workers-comp-leads
 - Employment law leads for law firms: https://acquiredpro.io/employment-law-leads-for-law-firms
+- Law firm FAQ: https://acquiredpro.io/faq
+- Exclusive vs shared leads: https://acquiredpro.io/exclusive-vs-shared-leads
+- Pay-per-lead vs PPC: https://acquiredpro.io/pay-per-lead-vs-ppc-for-law-firms
+- How we screen leads: https://acquiredpro.io/how-we-screen-leads
 - Privacy Policy: https://acquiredpro.io/privacy
 - Terms of Service: https://acquiredpro.io/terms
 
@@ -111,3 +115,21 @@ In real time, by email, text, or CRM, with the screening answers.
 
 Is Acquired Pro a law firm?
 No. Acquired Pro is a marketing company. It is not a law firm and does not provide legal advice.
+
+What does exclusive mean?
+An exclusive lead is sent to one law firm only. It is not shared with other firms and it is not resold.
+
+How does pay-per-lead work?
+Acquired Pro sells leads on a pay-per-lead basis. People who fail screening are screened out before a lead is counted. Prices are not listed on the site.
+
+What is the replacement policy?
+Bad numbers and duplicates are replaced free. A lead outside the firm's states is replaced free. A lead that was delivered, reached, and then declined to hire the firm is still a delivered lead.
+
+How is consent captured?
+Each person gives consent to be contacted by the firm. Every delivered lead comes with a TrustedForm certificate showing what they agreed to, and when.
+
+How is this different from shared lead vendors?
+Shared lead vendors may send one inquiry to more than one firm. Acquired Pro sends each lead to one firm only.
+
+How is this different from running a firm's own ads?
+With pay-per-lead, Acquired Pro runs the campaigns, screens every person who responds, and delivers qualified exclusive leads. When a firm runs its own Google, Meta, or Local Services ads, the firm manages the campaigns, the screening, and the follow-up.
