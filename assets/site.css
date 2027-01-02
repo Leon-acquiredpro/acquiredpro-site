@@ -102,7 +102,7 @@
   .hero .form-shell iframe{min-height:960px}
   .closing{text-align:center}
   .closing .wrap{grid-template-columns:1fr;justify-items:center}
-  .closing .sec-head{margin-left:auto;margin-right:auto}
+  .closing .sec-head{margin-left:auto;margin-right:auto;margin-bottom:0}
   .closing .cta{display:flex;justify-content:center;margin-top:2.2rem}
 
   .faq{max-width:52rem}
@@ -131,6 +131,17 @@
   @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+  /* expanded B2B copy */
+  .copy{max-width:44rem}
+  .copy p,.copy li{color:var(--ink-2)}
+  .copy p + p{margin-top:1rem}
+  .copy ul{margin:.8rem 0 0;padding-left:1.2rem}
+  .copy li + li{margin-top:.4rem}
+  .answer{max-width:44rem;margin:0 0 1.4rem;padding:1.1rem 1.2rem;background:var(--surface);border:1px solid var(--rule);border-radius:12px;color:var(--ink-2)}
+  .answer strong{color:var(--ink)}
+  .dark .answer{background:var(--night-2);border-color:var(--night-rule);color:var(--night-ink-2)}
+  .dark .answer strong{color:var(--night-ink)}
+
   /* vertical pages (/workers-comp-leads, /employment-law-leads-for-law-firms) */
   .crumb{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;color:var(--ink-3);text-decoration:none}
   .crumb:hover{color:var(--ink)}
@@ -151,3 +162,7 @@
   .more:hover{color:var(--pine-deep)}
   @media (max-width:900px){.screen{grid-template-columns:1fr}}
   .hero.v h1{font-size:clamp(2.3rem,4.4vw,3.4rem)}
+
+  .hero.v .crumb + p{margin-top:1.2rem}
+  footer .brand svg{width:30px;height:30px}
+  noscript img.pixel{display:none}
